@@ -1,0 +1,27 @@
+# BIS RAG Pipeline – Python dependencies
+# Install with: pip install -r requirements.txt
+
+# ── PDF Extraction ─────────────────────────────────────────────────────────────
+pdfplumber>=0.10.0
+PyMuPDF>=1.23.0
+
+# ── Embedding Model ────────────────────────────────────────────────────────────
+sentence-transformers>=2.7.0
+torch>=2.0.0
+
+# ── Vector Index ──────────────────────────────────────────────────────────────
+faiss-cpu>=1.7.4
+
+# ── LLM Integration ───────────────────────────────────────────────────────────
+openai>=1.0.0               # Requires OPENAI_API_KEY env var
+
+# ── Numeric / Utility ──────────────────────────────────────────────────────────
+numpy>=1.24.0
+tqdm>=4.65.0
+
+# ── Optional: Hybrid BM25 retrieval ──────────────────────────────────────────
+# Uncomment to enable --hybrid flag:
+# rank-bm25>=0.2.2
+
+# ── Optional: Alternative vector store ────────────────────────────────────────
+# chromadb>=0.4.0
